@@ -1,3 +1,8 @@
+// Program: Advanced Blood Type Health Advisor
+// Description:
+// This program asks the user for a blood type (A, B, AB, O)
+// and displays nutrition and exercise recommendations.
+// The user can check multiple blood types using a loop.
 #include <iostream>
 #include <string>
 using namespace std;
@@ -71,4 +76,5 @@ void getRecommendations(string* bloodType) {
             break;
     }
    
+
 }
